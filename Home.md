@@ -7,7 +7,6 @@ Here you'll find all the necessary documentation to get started, understand the 
 ## Contents
 - [Overview](Overview.md)
 - [Installation](Installation.md)
-- [Architecture](Architecture.md)
 - [API](API.md)
 - [Usage](Usage.md)
 - [FAQ](FAQ.md)
