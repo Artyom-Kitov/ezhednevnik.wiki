@@ -8,5 +8,4 @@ Here you'll find all the necessary documentation to get started, understand the 
 - [Overview](Overview.md)
 - [Installation](Installation.md)
 - [API](API.md)
-- [Usage](Usage.md)
 - [FAQ](FAQ.md)
