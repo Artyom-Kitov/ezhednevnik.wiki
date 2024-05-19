@@ -10,6 +10,7 @@
 1. Clone the repository:
 ```sh
 git clone https://github.com/Artyom-Kitov/ezhednevnik.git
+cd ezhednevnik
 ```
 2. Start the database:
 ```sh
