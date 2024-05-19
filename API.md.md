@@ -1,5 +1,7 @@
 # API Documentation
 
+For more info check out [our Postman collection](https://github.com/Artyom-Kitov/ezhednevnik/blob/master/EZHEDNEVNIK.postman_collection.json). Available only in Russian.
+
 ## Endpoints
 
 ### GET /tasks
